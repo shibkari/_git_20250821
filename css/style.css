@@ -1,5 +1,5 @@
 .shape {
-  stroke-width: 5;
+  stroke-width: 5px;
 }
 
 .square {
@@ -11,6 +11,7 @@
   fill: palevioletred;
   stroke: crimson;
 }
+
 .rectangle {
   fill: lightgreen;
   stroke: green;
