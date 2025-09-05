@@ -1,10 +1,7 @@
-.shape {
-  stroke-width: 5px;
-}
-
 .square {
   fill: cornflowerblue;
   stroke: darkblue;
+  stroke-width: 5px;
   transition: 2s;
 }
 .svg:hover .square {
@@ -15,12 +12,15 @@
 .rectangle {
   fill: lightgreen;
   stroke: green;
+  stroke-width: 5px;
 }
 .circle {
   fill: orange;
   stroke: darkorange;
+  stroke-width: 5px;
 }
 .ellipse {
   fill: violet;
   stroke: purple;
+  stroke-width: 5px;
 }
