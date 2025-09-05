@@ -1,0 +1,25 @@
+.shape {
+  stroke-width: 5;
+}
+
+.square {
+  fill: cornflowerblue;
+  stroke: darkblue;
+  transition: 2s;
+}
+.svg:hover .square {
+  fill: palevioletred;
+  stroke: crimson;
+}
+.rectangle {
+  fill: lightgreen;
+  stroke: green;
+}
+.circle {
+  fill: orange;
+  stroke: darkorange;
+}
+.ellipse {
+  fill: violet;
+  stroke: purple;
+}
